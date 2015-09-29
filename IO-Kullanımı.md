@@ -1,4 +1,7 @@
 **NanoSecure Geliştirci Klavuzu**
+> I/O Nedir
+* PCB üzerindeki "Genel kullanıma" açık Giriş/Çıkış Birimleridir ve "**io.***" parametresi ile kullanılır.
+
 >I/O Değişkenleri ve Anlamları
 
 * **io.HIGH(1)** = I/O Pin'e 1 değeri verir.
@@ -10,8 +13,7 @@
 * **io.read(1)** = Giriş Tipli I/O'dan değer okur.
 * **io.write(1, io.HIGH)** Çıkış Tipli I/O'ya 1'değeri atar.
 
-> I/O Kullanımı
-* I/O Genel kullanıma açıktır ve "**io.***" parametresi ile kullanılır.
+>I/O Kullanım Örnekleri
 
 __I/O OUTPUT__
 
