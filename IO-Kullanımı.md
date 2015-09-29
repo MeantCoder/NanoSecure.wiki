@@ -51,7 +51,7 @@ deger = io.read(2) -- 2 numaralı IO pinine bağlı PIR'den veri okuduk ve deger
 if(deger == 1)
 io.write(led, io.HIGH) -- 2 numaralı IO 1 değerini gönderdiyse LED yandı
 else if(deger == 0)
-io.write(led, io.LOW)
+io.write(led, io.LOW) -- 2 numaralı IO 0 değerini gönderdiyse LED söndü
 ```
 
 * Bu şekilde yaparsak PIR 0 değerinde iken yani hareket yokken led kapalı, PIR 1 değerinde ise led açık
