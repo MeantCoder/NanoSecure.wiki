@@ -2,6 +2,7 @@
 
 
 > I/O Kullanımı
+* I/O Genel kullanıma açıktır ve "**io.***" parametresi ile kullanılır.
 
 __I/O OUTPUT__
 
@@ -19,3 +20,20 @@ __I/O READ__
 
 `io.read(2)`
 * Buradaki "**2**" I/O pinidir. io.**read**" ise 2 numaralı I/O'dan veri okunacağını belirtir.
+
+__Basit I/O Örneği__
+
+* Elimizde 1 PIR (Positive Infra-Red) Sensör olduğunu varsayalım ve bu sensör 2. numaralı I/O pinindedir.
+* PIR sensörü hareket algıladığında 1 numaralı I/O pinine bağlı LED (Light Emitting Diode) yansın.
+
+
+```
+var pir = 2
+var led = 1
+int deger = 0 
+deger = io.read(2) // 2 numaralı I/O pinine bağlı PIR'den veri okuduk ve deger değişkenine attık.
+if(deger == 1)
+io.write(led, io.HIGH) // 2 numaralı I/O 1 değerini gönderdiyse LED yandı
+else if(deger == 0)
+io.write(led, io.LOW)
+```
