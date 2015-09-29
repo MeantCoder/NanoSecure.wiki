@@ -3,8 +3,8 @@
 
 * **io.HIGH(1)** = I/O Pin'e 1 değeri verir.
 * **io.LOW(1)** = I/O Pin'e 0 değeri verir.
-* **io.IN(1)** = **io.IN(1)** = I/O Pin'i Giriş olarak ayarlar.
-* **io.OUT(1)** = **io.OUT(1)** = I/O Pin'i Çıkış olarak ayarlar.
+* **io.IN(1)** = I/O Pin'i Giriş olarak ayarlar.
+* **io.OUT(1)** = I/O Pin'i Çıkış olarak ayarlar.
 * **io.mode(1, io.IN)** = I/O Pin'i Giriş olarak belirler.
 * **io.mode(1, io.OUT)** = I/O Pin'i Çıkış olarak belirler.
 * **io.read(1)** = Giriş Tipli I/O'dan değer okur.
