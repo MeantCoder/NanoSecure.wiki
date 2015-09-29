@@ -25,7 +25,7 @@ __I/O INPUT__
 
 `io.mode(2, io.IN)`
 
-* Buradaki "**2**" I/O pinidir. "io.**IN**" ise veri girişi yapılacağını bilirtir.
+* Buradaki "**2**" I/O pinidir. "io.**IN**" ise veri girişi yapılacağını belirtir.
 
 __I/O READ__
 
