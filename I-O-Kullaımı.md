@@ -27,13 +27,15 @@ __Basit I/O Örneği__
 * PIR sensörü hareket algıladığında 1 numaralı I/O pinine bağlı LED (Light Emitting Diode) yansın.
 
 
-```
+```lua
 var pir = 2
 var led = 1
 int deger = 0 
-deger = io.read(2) // 2 numaralı I/O pinine bağlı PIR'den veri okuduk ve deger değişkenine attık.
+deger = io.read(2) -- 2 numaralı IO pinine bağlı PIR'den veri okuduk ve deger değişkenine attık.
 if(deger == 1)
-io.write(led, io.HIGH) // 2 numaralı I/O 1 değerini gönderdiyse LED yandı
+io.write(led, io.HIGH) -- 2 numaralı IO 1 değerini gönderdiyse LED yandı
 else if(deger == 0)
 io.write(led, io.LOW)
 ```
+
+* Bu şekilde yaparsak PIR 0 değerinde iken yani hareket yokken led kapalı, PIR 1 değerinde ise şed açık
